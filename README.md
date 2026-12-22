@@ -16,13 +16,14 @@ Tool debloat satu menu untuk STB **B760H, B860H V1/V2/V5, dan HG680P**, ala Univ
   - **JANGAN DISENTUH** — Settings, System UI, Play Store, Play Services, Bluetooth/remote, dll. Tool menolak mematikan kategori ini.
 - Tes koneksi + deteksi model/Android STB, backup daftar aplikasi sebelum debloat.
 - Menu install tvOS Launcher v2.5.0 (butuh Android 6.0 / API 23 ke atas).
+- **Menu 9 ALL IN (v1.1.0)** — debloat AMAN + aplikasi operator sekaligus sekali jalan, tanpa ditanya Y/N satu-satu. Launcher/home operator dilewati otomatis kalau tvOS Launcher belum jadi Home default.
 
 ## Cara pakai
 
-1. Download `debloat-universal-stb.zip` dari [Releases](https://github.com/djavamedia/djava-launcher/releases), ekstrak (jangan jalankan dari dalam zip).
+1. Download `debloat-universal-stb-allin.zip` dari [Releases](https://github.com/djavamedia/djava-launcher/releases), ekstrak (jangan jalankan dari dalam zip).
 2. Laptop Windows dan STB harus satu WiFi. **Debugging USB di STB harus ON.**
 3. Klik 2x `DJAVA-DEBLOAT-UNIVERSAL.bat`.
-4. Menu 8 ganti IP STB bila perlu, menu 1 tes koneksi (terima popup Allow USB debugging di TV), menu 2 lihat daftar aplikasi, menu 3 debloat AMAN, menu 4 debloat HATI-HATI, menu 7 UNDO bila ada masalah.
+4. Menu 8 ganti IP STB bila perlu, menu 1 tes koneksi (terima popup Allow USB debugging di TV), menu 2 lihat daftar aplikasi, menu 3 debloat AMAN, menu 4 debloat HATI-HATI, **menu 9 ALL IN** (aman + operator sekaligus, ketik `ALLIN`), menu 7 UNDO bila ada masalah.
 5. Sesudah debloat: restart STB, tes remote, WiFi, Play Store, YouTube.
 
 Panduan lengkap ada di `BACA-DULU.txt` di dalam zip.
